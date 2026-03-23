@@ -1,0 +1,24 @@
+# ========================
+# Frontend (React)
+# ========================
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+
+# ========================
+# Backend (Spring Boot)
+# ========================
+backend/target/
+backend/*.log
+
+# ========================
+# Common
+# ========================
+.env
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
